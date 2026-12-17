@@ -7,6 +7,8 @@ This project collects, cleans and analyses rainfall, temperature and soil data
 to model maize yield. A trained Ridge regression pipeline is served through a
 Streamlit app (`app.py`) for interactive predictions.
 
+![App screenshot](assets/screenshot.png)
+
 ## Project structure
 - `data/` : raw and processed datasets (FAOSTAT maize, CHIRPS rainfall, weather, soil)
 - `src/` : data collection, preprocessing, analysis and model training scripts
