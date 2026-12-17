@@ -1,0 +1,36 @@
+sub_county,year,field_area_ha,production_mt,yield_mt_per_ha,review_status
+Garissa Township,2019,30,60.0,2.0,Normal
+Garissa Township,2020,47,24.0,0.5106382978723404,Normal
+Garissa Township,2021,27,21.0,0.7777777777777778,Normal
+Garissa Township,2022,24,23.0,0.9583333333333334,Normal
+Garissa Township,2023,17,170.0,10.0,Requires verification
+Fafi,2019,45,150.0,3.3333333333333335,Normal
+Fafi,2020,27,15.2,0.5629629629629629,Normal
+Fafi,2021,23,13.0,0.5652173913043478,Normal
+Fafi,2022,18,12.0,0.6666666666666666,Normal
+Fafi,2023,21,45.0,2.142857142857143,Normal
+Balambala,2019,45,150.0,3.3333333333333335,Normal
+Balambala,2020,35,18.0,0.5142857142857142,Normal
+Balambala,2021,23,15.0,0.6521739130434783,Normal
+Balambala,2022,15,13.0,0.8666666666666667,Normal
+Balambala,2023,15,30.0,2.0,Normal
+Dadaab,2019,30,100.0,3.3333333333333335,Normal
+Dadaab,2020,10,4.0,0.4,Normal
+Dadaab,2021,22,11.0,0.5,Normal
+Dadaab,2022,17,9.0,0.5294117647058824,Normal
+Dadaab,2023,33,70.0,2.121212121212121,Normal
+Lagdera,2019,60,1080.0,18.0,Requires verification
+Lagdera,2020,20,11.0,0.55,Normal
+Lagdera,2021,10,5.0,0.5,Normal
+Lagdera,2022,7,1.0,0.14285714285714285,Normal
+Lagdera,2023,18,10.0,0.5555555555555556,Normal
+Ijara,2019,80,285.0,3.5625,Normal
+Ijara,2020,20,18.0,0.9,Normal
+Ijara,2021,20,9.0,0.45,Normal
+Ijara,2022,17,7.0,0.4117647058823529,Normal
+Ijara,2023,27,20.0,0.7407407407407407,Normal
+Hulugho,2019,80,250.0,3.125,Normal
+Hulugho,2020,22,23.0,1.0454545454545454,Normal
+Hulugho,2021,20,10.0,0.5,Normal
+Hulugho,2022,9,5.0,0.5555555555555556,Normal
+Hulugho,2023,11,12.0,1.0909090909090908,Normal

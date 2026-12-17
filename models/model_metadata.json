@@ -1,0 +1,37 @@
+{
+    "model_name": "Ridge Regression",
+    "feature_set": "Climate + Soil",
+    "target": "yield_mt_per_ha",
+    "target_unit": "tonnes per hectare",
+    "training_observations": 33,
+    "training_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+    ],
+    "sub_counties": [
+        "Balambala",
+        "Dadaab",
+        "Fafi",
+        "Garissa Township",
+        "Hulugho",
+        "Ijara",
+        "Lagdera"
+    ],
+    "features": [
+        "sub_county",
+        "year",
+        "rainfall_mm",
+        "mean_temperature_c",
+        "max_temperature_c",
+        "soil_ph",
+        "organic_carbon_g_kg",
+        "clay_percent",
+        "sand_percent",
+        "total_nitrogen_g_kg"
+    ],
+    "ridge_alpha": 1.0,
+    "status": "Experimental - not yet operationally validated"
+}
